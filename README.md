@@ -17,7 +17,7 @@ DiM图形素材导出（DiM CARD bin Sprite Dump）<br />
 ※秒杀文件用于快速获得活力值和刷胜利次数用，可直接用究极体制作<br />
 
 ### DIM数据获取页
-https://ruisan.blog.jp/b.html
+https://ruimusume.github.io/DiM_BACKUP/index.html
 <hr>
 教学原帖 https://ruisan.blog.jp/archives/9756028.html<br />
 <br />
