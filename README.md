@@ -21,9 +21,7 @@ https://ruimusume.github.io/DiM_BACKUP/index.html
 <hr>
 教学原帖 https://ruisan.blog.jp/archives/9756028.html<br />
 <br />
-<div align="center">
-<img  src="https://livedoor.blogimg.jp/ruimusume/imgs/c/c/cc147f71.jpg" width="1000" border="0" alt="DIGIMON VITAL BRACELET" hspace="5" class="pict">
-</div>
+<div align="center"><img src="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/GAMMAMON.jpg?raw=true" /></div>
 
 <blockquote> <b>CH341A编程器接线示意图方案</b><br />
   点击图片可以查看大图<br />
