@@ -304,6 +304,9 @@ body.no-scroll { overflow: hidden; }
 .combo-dl .zip-btn { width: 100%; min-width: 0; }
 .row-note { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
 .row-note .release-note { margin-top: 0; max-width: 100%; }
+.bonus.multi-images { flex-direction: column; align-items: flex-start; gap: 10px; }
+.bonus-figure { display: flex; flex-direction: column; gap: 5px; width: 100%; margin: 0; }
+.bonus-figure .note-thumb { width: 80px; }
 
 /* empty + footer */
 .empty {
@@ -456,8 +459,8 @@ footer .by { color: #334155; font-size: 14px; font-weight: 600; letter-spacing: 
         <div class="stats">
           <div class="stat"><strong>53</strong><span>RELEASES</span></div>
           <div class="stat"><strong>15</strong><span>OTP RECORDS</span></div>
-          <div class="stat"><strong>2021.03.13</strong><span>FIRST</span></div>
-          <div class="stat"><strong>2024.02.22</strong><span>LATEST</span></div>
+          <div class="stat" title="页面访问次数"><strong id="visit-count">—</strong><span>PAGE VIEWS</span></div>
+          <div class="stat" title="GitHub Releases 全部 ZIP 的下载总次数"><strong id="download-count">—</strong><span>ZIP DOWNLOADS</span></div>
           <div class="stat"><strong>21.6 MB</strong><span>TOTAL ZIP</span></div>
         </div>
       </div>
@@ -472,7 +475,7 @@ footer .by { color: #334155; font-size: 14px; font-weight: 600; letter-spacing: 
   </div>
 
   <div class="table-head" aria-hidden="true">
-    <span>图片</span><span>名称 / 发售日期</span><span style="text-align:right">特典图片</span><span>BIN &amp; OTP 校验</span><span style="text-align:right">下载</span>
+    <span>图片</span><span>名称 / 发售日期</span><span style="text-align:right">特典图片</span><span>校验</span><span style="text-align:right">下载</span>
   </div>
 
   <section id="list" aria-label="DIM 发布列表">
@@ -486,10 +489,10 @@ footer .by { color: #334155; font-size: 14px; font-weight: 600; letter-spacing: 
   <div class="cell dl"><a class="zip-btn" href="https://github.com/Ruimusume/DiM_BACKUP/releases/download/none/VS.MEMORY.zip" download title="下载 VS MEMORY.zip"><span class="icon icon-dl" aria-hidden="true"></span><span class="zip-txt"><strong>下载 ZIP</strong><small>4.5 KB</small></span></a></div>
   <div class="row-note"><div class="release-note"><span>购买初代手环内付</span></div></div>
 </article>
-<article class="release-row" data-search="购买初代手环内付 impulse city 2021-03-13 061082cbede5c35bde24554fd287a3a1 74d2b203 02">
+<article class="release-row" data-search="购买初代手环内付 バイタルブレス デジタルモンスター ver.black バイタルブレス デジタルモンスター ver.white impulse city 2021-03-13 061082cbede5c35bde24554fd287a3a1 74d2b203 02">
   <div class="cell thumb"><a class="thumb-link" href="img/IMPULSE%20CITY.png" data-title="IMPULSE CITY" title="点击查看大图"><img src="img/IMPULSE%20CITY.png" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/IMPULSE%20CITY.png?raw=true" alt="IMPULSE CITY" loading="lazy" decoding="async"></a></div>
   <div class="cell name-cell"><div class="name-top"><span class="idx">#02</span><h3>IMPULSE CITY</h3></div><div class="date"><span class="icon icon-cal" aria-hidden="true"></span><span class="date-label">发售日期</span> 2021-03-13</div></div>
-  <div class="cell bonus"><a class="note-thumb thumb-link" href="img/IMPULSE%20CITY.jpg" data-title="バイタルブレス デジタルモンスター ver.BLACK &amp; ver.WHITE" title="点击查看大图"><img src="img/IMPULSE%20CITY.jpg" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/IMPULSE%20CITY.jpg?raw=true" alt="バイタルブレス デジタルモンスター ver.BLACK &amp; ver.WHITE" loading="lazy" decoding="async"></a></div>
+  <div class="cell bonus multi-images"><figure class="bonus-figure"><a class="note-thumb thumb-link" href="img/VBB.jpg" data-title="バイタルブレス デジタルモンスター ver.BLACK" title="点击查看大图"><img src="img/VBB.jpg" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/VBB.jpg?raw=true" alt="バイタルブレス デジタルモンスター ver.BLACK" loading="lazy" decoding="async"></a></figure><figure class="bonus-figure"><a class="note-thumb thumb-link" href="img/VBW.jpg" data-title="バイタルブレス デジタルモンスター ver.WHITE" title="点击查看大图"><img src="img/VBW.jpg" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/VBW.jpg?raw=true" alt="バイタルブレス デジタルモンスター ver.WHITE" loading="lazy" decoding="async"></a></figure></div>
   <div class="cell md5-cell"><div class="hash"><span class="hash-label">BIN</span><div class="hash-values"><div class="hv"><span class="hv-k">MD5</span><code class="md5">061082CBEDE5C35BDE24554FD287A3A1</code></div><div class="hv"><span class="hv-k">CRC32</span><code class="crc">74D2B203</code></div></div></div></div>
   <div class="cell dl"><a class="zip-btn" href="https://github.com/Ruimusume/DiM_BACKUP/releases/download/none/IMPULSE.CITY.zip" download title="下载 IMPULSE CITY.zip"><span class="icon icon-dl" aria-hidden="true"></span><span class="zip-txt"><strong>下载 ZIP</strong><small>414.3 KB</small></span></a></div>
   <div class="row-note"><div class="release-note"><span>购买初代手环内付</span></div></div>
@@ -844,10 +847,10 @@ footer .by { color: #334155; font-size: 14px; font-weight: 600; letter-spacing: 
   </div>
   <div class="row-note"><div class="release-note"><span>BEMEMORY SPECIAL SELECTION vol.1 DRAGONIC BLAZE &amp; RAMPAGE OF THE BEAST</span><a href="https://toy.bandai.co.jp/ja/item/01_3803/" target="_blank" rel="noopener">资料</a></div></div>
 </article>
-<article class="release-row" data-search="pb限定 bememory digimon seekers ルガモンdim &amp; digimon linkerバンドセット 早期购买特典 初版资料 再版资料 loogamon be 2023-05-24 feba3b0b49490dd7e10c5d3b10c09722 f6a1c53a cd1aa8f776dda87d9a5de08f04355613 8cd5cb3c 46">
+<article class="release-row" data-search="pb限定 bememory digimon seekers ルガモンdim &amp; digimon linkerバンドセット 早期购买特典 bememory digimon seekers ルガモンdim &amp; digimon linkerバンドセット bememory digimon seekers ルガモンdim 初版资料 再版资料 loogamon be 2023-05-24 feba3b0b49490dd7e10c5d3b10c09722 f6a1c53a cd1aa8f776dda87d9a5de08f04355613 8cd5cb3c 46">
   <div class="cell thumb"><a class="thumb-link" href="img/LOOGAMON%20BE.png" data-title="LOOGAMON BE" title="点击查看大图"><img src="img/LOOGAMON%20BE.png" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/LOOGAMON%20BE.png?raw=true" alt="LOOGAMON BE" loading="lazy" decoding="async"></a></div>
   <div class="cell name-cell"><div class="name-top"><span class="idx">#46</span><h3>LOOGAMON BE</h3></div><div class="date"><span class="icon icon-cal" aria-hidden="true"></span><span class="date-label">发售日期</span> 初版 2023-05-24 / 再版 2023-10-23</div></div>
-  <div class="cell bonus"></div>
+  <div class="cell bonus multi-images"><figure class="bonus-figure"><a class="note-thumb thumb-link" href="img/LOOGAMON%20BE.jpg" data-title="BEMEMORY DIGIMON SEEKERS ルガモンDim &amp; DIGIMON LINKERバンドセット" title="点击查看大图"><img src="img/LOOGAMON%20BE.jpg" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/LOOGAMON%20BE.jpg?raw=true" alt="BEMEMORY DIGIMON SEEKERS ルガモンDim &amp; DIGIMON LINKERバンドセット" loading="lazy" decoding="async"></a></figure><figure class="bonus-figure"><a class="note-thumb thumb-link" href="img/LOOGAMON.png" data-title="BEMEMORY DIGIMON SEEKERS ルガモンDim" title="点击查看大图"><img src="img/LOOGAMON.png" data-remote="https://github.com/Ruimusume/DiM_BACKUP/blob/main/img/LOOGAMON.png?raw=true" alt="BEMEMORY DIGIMON SEEKERS ルガモンDim" loading="lazy" decoding="async"></a></figure></div>
   <div class="cell md5-cell"><div class="hash"><span class="hash-label">BIN</span><div class="hash-values"><div class="hv"><span class="hv-k">MD5</span><code class="md5">FEBA3B0B49490DD7E10C5D3B10C09722</code></div><div class="hv"><span class="hv-k">CRC32</span><code class="crc">F6A1C53A</code></div></div></div><div class="hash otp"><span class="hash-label otp">OTP</span><div class="hash-values"><div class="hv"><span class="hv-k">MD5</span><code class="md5" title="OTP_MD5.txt 未记录 MD5，已按 OTP 文件重新计算">CD1AA8F776DDA87D9A5DE08F04355613</code></div><div class="hv"><span class="hv-k">CRC32</span><code class="crc">8CD5CB3C</code></div></div></div></div>
   <div class="cell dl"><a class="zip-btn" href="https://github.com/Ruimusume/DiM_BACKUP/releases/download/none/LOOGAMON.BE.zip" download title="下载 LOOGAMON BE.zip"><span class="icon icon-dl" aria-hidden="true"></span><span class="zip-txt"><strong>下载 ZIP</strong><small>632.4 KB</small></span></a></div>
   <div class="row-note"><div class="release-note"><span>PB限定 BEMEMORY DIGIMON SEEKERS ルガモンDim &amp; DIGIMON LINKERバンドセット 早期购买特典</span><a href="https://p-bandai.jp/item/item-1000186704/" target="_blank" rel="noopener">初版资料</a> <a href="https://p-bandai.jp/item/item-1000195086/" target="_blank" rel="noopener">再版资料</a></div></div>
@@ -1001,6 +1004,48 @@ footer .by { color: #334155; font-size: 14px; font-weight: 600; letter-spacing: 
   window.addEventListener('scroll', onScroll, { passive: true });
   top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   onScroll();
+})();
+</script>
+<script>
+(function () {
+  var visitEl = document.getElementById('visit-count');
+  var downloadEl = document.getElementById('download-count');
+
+  fetch('https://countapi.mileshilliard.com/api/v1/hit/ruimusume-dim-index-visits', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('visit'); return r.json(); })
+    .then(function (data) {
+      if (data && typeof data.value === 'number') visitEl.textContent = data.value.toLocaleString();
+    })
+    .catch(function () { visitEl.title = '访问计数暂时不可用'; });
+
+  var FALLBACK_DOWNLOADS = 58;
+  var CACHE_KEY = 'dim-zip-download-total';
+  var cached = null;
+  try { cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
+
+  function showDownloads(value) {
+    downloadEl.textContent = Number(value).toLocaleString();
+  }
+
+  if (cached && Date.now() - cached.time < 10 * 60 * 1000) {
+    showDownloads(cached.value);
+  } else {
+    fetch('https://ungh.cc/repos/Ruimusume/DiM_BACKUP/releases', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('downloads'); return r.json(); })
+      .then(function (data) {
+        var release = (data.releases || []).filter(function (item) { return item.tag === 'none'; })[0];
+        if (!release) throw new Error('release');
+        var total = (release.assets || []).reduce(function (sum, asset) {
+          return sum + (/\.zip$/i.test(asset.downloadUrl || '') ? (asset.downloadCount || 0) : 0);
+        }, 0);
+        showDownloads(total);
+        try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ value: total, time: Date.now() })); } catch (e) {}
+      })
+      .catch(function () {
+        showDownloads(cached ? cached.value : FALLBACK_DOWNLOADS);
+        downloadEl.title = 'GitHub 下载计数暂时不可用，显示最近记录';
+      });
+  }
 })();
 </script>
 </body>
